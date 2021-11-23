@@ -1,5 +1,3 @@
-## Dockerization Guidelines
-
 I aspire to the following guidelines when packaging things _for this repo_. With production and/or critical software, some additional steps like version-pinning and health checks are highly recommended.
 
 **NOTE!** *I am in the process of updating some of these guidelines.*
